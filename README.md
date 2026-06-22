@@ -23,7 +23,7 @@ You need the Qt6 and X11 development headers to compile the C++ backend. Please 
 
 **1. Clone and Build the Backend**
 ```bash
-git clone [https://github.com/YOUR_USERNAME/dockapp-swallower.git](https://github.com/YOUR_USERNAME/dockapp-swallower.git)
+git clone [https://github.com/kariyna/dockapp-swallower.git](https://github.com/kariyna/dockapp-swallower.git)
 cd dockapp-swallower
 mkdir build && cd build
 
