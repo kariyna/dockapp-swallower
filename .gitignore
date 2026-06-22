@@ -1,0 +1,14 @@
+# Ignore the CMake build directory completely
+build/
+
+# Ignore Vim swap files
+*.swp
+*.swo
+*~
+
+# Ignore general CMake generation files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
